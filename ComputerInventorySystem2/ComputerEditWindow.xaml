@@ -1,0 +1,53 @@
+﻿<Window x:Class="ComputerInventorySystem2.ComputerEditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Редактирование компьютера" Height="450" Width="400"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize">
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0">
+            <Label Content="Инвентарный номер:"/>
+            <TextBox x:Name="TxtInventoryNumber" MaxLength="100"/>
+
+            <Label Content="Модель:" Margin="0,10,0,0"/>
+            <TextBox x:Name="TxtModel" MaxLength="100"/>
+
+            <Label Content="Процессор:" Margin="0,10,0,0"/>
+            <TextBox x:Name="TxtProcessor" MaxLength="100"/>
+
+            <Label Content="ОЗУ:" Margin="0,10,0,0"/>
+            <TextBox x:Name="TxtRAM" MaxLength="50"/>
+
+            <Label Content="Накопитель:" Margin="0,10,0,0"/>
+            <TextBox x:Name="TxtStorage" MaxLength="100"/>
+
+            <Label Content="Статус:" Margin="0,10,0,0"/>
+            <ComboBox x:Name="CmbStatus" SelectedIndex="0">
+                <ComboBoxItem Content="В эксплуатации"/>
+                <ComboBoxItem Content="На ремонте"/>
+                <ComboBoxItem Content="Резерв"/>
+                <ComboBoxItem Content="Списан"/>
+            </ComboBox>
+
+            <Label Content="Подразделение:" Margin="0,10,0,0"/>
+            <TextBox x:Name="TxtDepartment" MaxLength="100"/>
+
+            <Label Content="Кабинет:" Margin="0,10,0,0"/>
+            <TextBox x:Name="TxtLocation" MaxLength="100"/>
+
+            <Label Content="Примечания:" Margin="0,10,0,0"/>
+            <TextBox x:Name="TxtNotes" MaxLength="200" Height="60" 
+                     TextWrapping="Wrap" AcceptsReturn="True"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,15,0,0">
+            <Button x:Name="BtnOk" Content="OK" Click="BtnOk_Click" Width="80" Margin="0,0,10,0"/>
+            <Button x:Name="BtnCancel" Content="Отмена" Click="BtnCancel_Click" Width="80"/>
+        </StackPanel>
+    </Grid>
+</Window>
